@@ -3,6 +3,7 @@
 Copyright (c) 2019 - present AppSeed.us
 """
 
+import utils.session
 import os
 
 from django.core.asgi import get_asgi_application
